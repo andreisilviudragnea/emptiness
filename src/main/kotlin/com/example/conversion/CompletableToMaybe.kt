@@ -8,11 +8,8 @@ private fun completableToMaybeStep1(input: String): Completable {
     return Completable.complete()
 }
 
-private fun completableToMaybeStep2(input: String): Maybe<String> {
-    return Maybe.just(input)
-}
+private fun completableToMaybeStep2(input: String): Maybe<String> = Maybe.just(input)
 
-fun completableToMaybeExample(input: String): Maybe<String> {
-    return completableToMaybeStep1(input)
+fun completableToMaybeExample(input: String): Maybe<String> =
+    completableToMaybeStep1(input)
         .andThen(completableToMaybeStep2(input))
-}

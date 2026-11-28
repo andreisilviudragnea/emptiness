@@ -1,16 +1,10 @@
 package com.example
 
-private suspend fun monoSuspendStep1(input: String): String? {
-    return input
-}
+private suspend fun monoSuspendStep1(input: String): String? = input
 
-private suspend fun monoSuspendStep2(input: String): String? {
-    return input
-}
+private suspend fun monoSuspendStep2(input: String): String? = input
 
-private suspend fun monoSuspendStep3(input: String): String? {
-    return input
-}
+private suspend fun monoSuspendStep3(input: String): String? = input
 
 suspend fun monoSuspendExample(input: String?): String? {
     if (input == null) {

@@ -17,10 +17,9 @@ private fun completableStep3(input: String): Completable {
     return Completable.complete()
 }
 
-fun completableExample(input: String): Completable {
-    return Completable
+fun completableExample(input: String): Completable =
+    Completable
         .complete()
         .andThen(completableStep1(input))
         .andThen(completableStep2(input))
         .andThen(completableStep3(input))
-}
